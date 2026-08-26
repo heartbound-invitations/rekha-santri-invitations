@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wedding of Rekha & Santri </title>
+    <!-- Hubungkan ke file CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="locked">
+
+<!-- ==========================================
+         AUDIO BACKGROUND & TOMBOL KONTROL MUSIK
+         ========================================== -->
+    <audio id="bgMusic" loop>
+        <source src="audio/lagu.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung elemen audio.
+    </audio>
+
+    <!-- Tombol Musik Melayang (Floating Music Button) -->
+    <div id="musicToggleBtn" class="music-floating-btn" onclick="toggleMusic()">
+        <span id="musicIcon" class="music-icon-spin">🎵</span>
+    </div>
+
+    <!-- 1. HERO SECTION / COVER UNDANGAN (LUXURY RED) -->
+    <section class="hero-section-luxury">
+        <div class="hero-luxury-overlay"></div>
+        
+        <div class="hero-luxury-container">
+            <!-- Teks Judul Atas -->
+            <p class="luxury-subtitle">Wedding Invitation</p>
+
+            <!-- Kotak Kartu Utama Marun -->
+            <div class="luxury-card-box">
+                <!-- Bingkai Foto Melengkung (Arch Frame) -->
+                <div class="luxury-arch-frame">
+                    <img src="images/foto-1.jpeg" alt="Rekha & Santri" class="luxury-couple-img">
+                </div>
+
+                <!-- Hiasan Bunga Sisi Kiri & Kanan (Sesuai Referensi) -->
+                <img src="images/bunga-hiasan.png" alt="Bunga Hiasan Kiri" class="luxury-floral-ornament floral-left">
+                <img src="images/bunga-hiasan.png" alt="Bunga Hiasan Kanan" class="luxury-floral-ornament floral-right">
+
+                <!-- Nama Pasangan Mempelai -->
+                <h1 class="luxury-couple-names">Rekha &amp; Santri</h1>
+            </div>
+
+            <!-- Informasi Kepada Tamu -->
+            <div class="luxury-guest-box">
+                <p class="luxury-guest-label">Especially For You</p>
+                <h2 id="guest-name" class="luxury-guest-name">Nama Tamu</h2>
+            </div>
+
+            <!-- Tombol Buka Undangan -->
+            <button id="open-invitation" class="luxury-btn-open">
+                ✉ Open Invitation
+            </button>
+        </div>
+    </section>
+
+    <!-- 2. SECTION HERO & COUNTDOWN (LUXURY RED THEME) -->
+    <section id="event-details" class="hero-countdown-section" style="background-image: url('images/foto-8.jpeg');">
+        <div class="hero-cd-overlay"></div>
+
+        <div class="hero-cd-content animate-content">
+            <!-- Teks Judul & Tanggal -->
+            <p class="hero-cd-subtitle">The Wedding Of</p>
+            <h1 class="hero-cd-title">Rekha &amp; Santri</h1>
+            <p class="hero-cd-date">27 September 2026</p>
+
+            <!-- Tombol Save the Date -->
+            <button id="save-date-btn" class="hero-cd-btn">
+                save the date
+            </button>
+
+            <!-- Kotak Hitung Mundur (Countdown Grid) -->
+            <div class="hero-cd-grid">
+                <div class="hero-cd-box">
+                    <span id="days">120</span>
+                    <p>Hari</p>
+                </div>
+                <div class="hero-cd-box">
+                    <span id="hours">08</span>
+                    <p>Jam</p>
+                </div>
+                <div class="hero-cd-box">
+                    <span id="minutes">15</span>
+                    <p>Menit</p>
+                </div>
+                <div class="hero-cd-box">
+                    <span id="seconds">36</span>
+                    <p>Detik</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SECTION QUOTES / AYAT (LUXURY RED THEME) -->
+    <section class="quotes-section">
+        <div class="quotes-card animate-content">
+            <!-- Ornamen Sudut Mewah -->
+            <div class="ornament-corner top-left"></div>
+            <div class="ornament-corner top-right"></div>
+            <div class="ornament-corner bottom-left"></div>
+            <div class="ornament-corner bottom-right"></div>
+
+            <div class="quote-icon">“</div>
+            <p class="quote-verse-text">
+                Di antara tanda-tanda (kebesaran)-Nya ialah bahwa Dia menciptakan pasangan-pasangan untukmu dari (jenis) dirimu sendiri agar kamu merasa tenteram kepadanya. Dia menjadikan di antaramu rasa cinta dan kasih sayang. Sesungguhnya pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir.
+            </p>
+            <p class="quote-source">— QS. Ar-Rum: 21 —</p>
+        </div>
+    </section>
+
+    <!-- 4. SECTION GROOM & BRIDE (LUXURY RED THEME) -->
+    <section class="groom-bride-section">
+        
+        <!-- Hiasan Bunga Pojok Kanan Atas (Di luar kartu, tertimpa sudut atas kartu) -->
+        <img src="images/bunga-hiasan.png" alt="Bunga Hiasan" class="gb-ornament gb-top-right">
+
+        <div class="groom-container animate-content">
+            
+            <!-- Teks Pembuka di Atas Kartu -->
+            <p class="groom-opening-text">
+                Dengan memohon rahmat dan ridha Allah SWT, kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri pernikahan kami.
+            </p>
+
+            <!-- PROFIL MEMPELAI PRIA -->
+            <div class="groom-profile-box">
+                <div class="gb-oval-frame">
+                    <img src="images/foto-7.jpeg" alt="Rkha Safira" class="gb-photo">
+                </div>
+                <img src="images/bunga-hiasan.png" alt="Bunga Hiasan" class="gb-ornament gb-groom-left">
+                
+                <h2 class="gb-name">Rekha Safira</h2>
+                <p class="gb-parents">Putra dari<br>Bapak Eri Fonda dan Ibu Wintarti</p>
+            </div>
+
+            <!-- SIMBOL & DI TENGAH -->
+            <div class="gb-ampersand">&amp;</div>
+
+            <!-- PROFIL MEMPELAI WANITA -->
+            <div class="groom-profile-box">
+                <div class="gb-oval-frame">
+                    <img src="images/foto-8.jpeg" alt="Ananda Putri" class="gb-photo">
+                </div>
+                <img src="images/bunga-hiasan.png" alt="Bunga Hiasan" class="gb-ornament gb-bride-right">
+
+                <h2 class="gb-name">Santri Syarif Hidayatullah</h2>
+                <p class="gb-parents">Putri dari<br>Bapak Sanusi Syam dan Ibu Mei Trisnawa</p>
+            </div>
+
+        </div>
+
+        <!-- Hiasan Bunga Pojok Kiri Bawah (Di luar kartu, tertimpa sudut bawah kartu) -->
+        <img src="images/bunga-hiasan.png" alt="Bunga Hiasan" class="gb-ornament gb-bottom-left">
+
+    </section>
+
+    <!-- 5. SECTION WEDDING EVENT / AKAD &RESEPSI (LUXURY RED THEME) -->
+    <section class="wedding-event-section">
+        <div class="we-container animate-content">
+            
+            <!-- Judul Atas -->
+            <h2 class="we-main-title">Save The Date</h2>
+
+            <!-- Kotak Kartu Utama Marun Berbingkai Arch -->
+            <div class="we-maroon-card">
+                
+                <!-- Hiasan Bunga Kiri & Kanan Atas -->
+                <img src="images/bunga-hiasan.png" alt="Bunga Hiasan" class="we-ornament we-ornament-left">
+                <img src="images/bunga-hiasan.png" alt="Bunga Hiasan" class="we-ornament we-ornament-right">
+
+                <!-- Ikon Cincin -->
+                <div class="we-ring-icon">
+                    <img src="images/cincin.png" alt="Cincin Pernikahan" class="we-ring-img">
+                </div>
+
+                <!-- Judul Acara -->
+                <h3 class="we-event-title">Resepsi</h3>
+
+                <!-- Baris Tanggal (Sabtu, 12 Desember 2026) dengan Garis Atas-Bawah -->
+                <div class="we-date-row">
+                    <!-- Kolom Hari (SABTU) -->
+                    <div class="we-date-stack">
+                        <span class="line-horizontal"></span>
+                        <span class="we-day">Minggu</span>
+                        <span class="line-horizontal"></span>
+                    </div>
+
+                    <!-- Kolom Angka Tanggal (12 DESEMBER) -->
+                    <div class="we-date-number">
+                        <p class="we-month">September</p>
+                        <h1>27</h1>
+                    </div>
+
+                    <!-- Kolom Tahun (2026) -->
+                    <div class="we-date-stack">
+                        <span class="line-horizontal"></span>
+                        <span class="we-year">2026</span>
+                        <span class="line-horizontal"></span>
+                    </div>
+                </div>
+
+                <!-- Waktu Acara -->
+                <p class="we-time">Pukul 15.00 WIB<br>s/d 20.00</p>
+
+                <!-- Lokasi Acara -->
+                <div class="we-location-box">
+                    <p class="we-loc-label">Lokasi Acara :</p>
+                    <p class="we-loc-address">
+                        Ayda Hotel Mangga Dua
+                    </p>
+                </div>
+
+                <!-- Tombol Lihat Lokasi -->
+                <a href="https://maps.app.goo.gl/aRrqWsYsHZZEtU4N9" target="_blank" class="we-btn-location">
+                    Lihat Lokasi
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION GALLERY / ALBUM (LUXURY RED THEME)
+         ========================================== -->
+    <section class="gallery-section">
+        <div class="gallery-container animate-content">
+            
+            <!-- Judul & Subjudul -->
+            <h2 class="gallery-main-title">Gallery</h2>
+            <p class="gallery-subtitle">
+                “A collection of beautiful moments that led us to forever.”
+            </p>
+
+            <!-- Susunan Kotak Foto (Grid Asimetris) -->
+            <div class="gallery-grid">
+                
+                <!-- Foto 1 (Besar di Atas) -->
+                <div class="gallery-item gallery-item-large">
+                    <div class="gallery-photo-box">
+                        <img src="images/foto-2.jpeg" alt="Photo 1" class="gallery-img">
+                    </div>
+                </div>
+
+                <!-- Foto 2 & 3 (Dua Kolom) -->
+                <div class="gallery-row">
+                    <div class="gallery-item gallery-item-small">
+                        <div class="gallery-photo-box">
+                            <img src="images/foto-1.jpeg" alt="Photo 2" class="gallery-img">
+                        </div>
+                    </div>
+                    <div class="gallery-item gallery-item-small">
+                        <div class="gallery-photo-box">
+                            <img src="images/foto-3.jpeg" alt="Photo 3" class="gallery-img">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Foto 4 & 5 (Dua Kolom) -->
+                <div class="gallery-row">
+                    <div class="gallery-item gallery-item-small">
+                        <div class="gallery-photo-box">
+                            <img src="images/foto-5.jpeg" alt="Photo 4" class="gallery-img">
+                        </div>
+                    </div>
+                    <div class="gallery-item gallery-item-small">
+                        <div class="gallery-photo-box">
+                            <img src="images/foto-8.jpeg" alt="Photo 5" class="gallery-img">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Foto 6 (Besar di Bawah) -->
+                <div class="gallery-item gallery-item-large">
+                    <div class="gallery-photo-box">
+                        <img src="images/foto-9.jpeg" alt="Photo 6" class="gallery-img">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION WEDDING GIFT / TOKEN OF LOVE
+         ========================================== -->
+    <section class="gift-section">
+        <div class="gift-container animate-content">
+            
+            <!-- Judul & Teks Pengantar -->
+            <h2 class="gift-main-title">A Token of Love</h2>
+            <p class="gift-subtitle">
+                Kehadiran, doa, dan restu Anda adalah hadiah yang paling berharga bagi kami. Apabila berkenan memberikan tanda kasih, Anda dapat menggunakan informasi Wedding Gift yang tersedia di bawah ini. Terima kasih atas segala doa dan perhatian yang telah diberikan.
+            </p>
+
+            <!-- Card Putih Lengkung -->
+            <div class="gift-card-wrapper">
+                
+                <!-- Info Rekening 1: BCA -->
+                <div class="gift-bank-item">
+                    <div class="bank-logo">
+                        <img src="images/logo-bca.png" alt="BCA">
+                    </div>
+                    <div class="bank-number" id="bcaNumber">6900705377</div>
+                    <div class="bank-name">a.n. Rekha Safira</div>
+                    <button class="gift-copy-btn" onclick="copyText('123456789', this)">
+                        <span class="copy-icon">📋</span> Salin Rekening Bank
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+     SECTION RSVP & GUEST WISHES (DIGABUNG MENJADI 1 SECTION)
+     ========================================== -->
+<section class="rsvp-section">
+    <div class="rsvp-container">
+        
+        <!-- Judul & Subjudul RSVP dengan Animasi Terpisah -->
+        <div class="rsvp-header animate-content">
+            <h2 class="rsvp-main-title">Konfirmasi Kehadiran &amp; Doa</h2>
+            <p class="rsvp-subtitle">Silakan isi konfirmasi kehadiran dan tuliskan doa restu Anda</p>
+        </div>
+
+        <!-- Form RSVP & Ucapan dengan Animasi & Delay -->
+        <form id="rsvp-form" class="rsvp-form animate-content delay-1" onsubmit="handleRsvpSubmit(event); return false;">
+            
+            <!-- Kartu Detail Kehadiran -->
+            <div class="rsvp-card">
+                
+                <!-- Nama Lengkap -->
+                <div class="rsvp-input-group">
+                    <label class="rsvp-label">Nama Lengkap :</label>
+                    <input type="text" id="rsvp-name" class="rsvp-text-input" placeholder="Masukan Nama Lengkap" required>
+                </div>
+
+                <!-- WhatsApp -->
+                <div class="rsvp-input-group">
+                    <label class="rsvp-label">WhatsApp :</label>
+                    <input type="tel" id="rsvp-phone" class="rsvp-text-input" placeholder="08xxxxxxxxxx" required>
+                </div> 
+
+                <!-- Kehadiran -->
+                <div class="rsvp-input-group">
+                    <label class="rsvp-label">Kehadiran :</label>
+                    <div class="rsvp-radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="attendance" value="Hadir" checked> Hadir
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="attendance" value="Tidak Hadir"> Tidak Hadir
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="attendance" value="Masih Ragu"> Masih Ragu
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Ucapan & Doa -->
+                <div class="rsvp-input-group">
+                    <label class="rsvp-label">Ucapan &amp; Doa :</label>
+                    <textarea id="rsvp-message" class="rsvp-textarea" rows="4" placeholder="Tuliskan ucapan dan doa restu..." required></textarea>
+                </div>
+
+            </div>
+
+            <!-- Tombol Kirim Konfirmasi Kehadiran & WhatsApp -->
+            <div class="rsvp-btn-wrapper">
+                <button type="submit" class="rsvp-submit-btn">Kirim Konfirmasi Kehadiran</button>
+            </div>
+        </form>
+
+        <!-- Bagian Daftar Ucapan Tamu (Guest Wishes List) dengan Animasi & Delay -->
+        <div class="wishes-container animate-content delay-2">
+            
+            <!-- Garis Pembatas -->
+            <div class="wishes-divider">
+                <span>Ucapan Tamu</span>
+            </div>
+
+            <!-- Daftar Ucapan Masuk -->
+            <div class="wishes-list" id="wishesList">
+                <div class="wish-item">
+                    <div class="wish-author">Andi (Hadir)</div>
+                    <div class="wish-stars">★★★★★</div>
+                    <div class="wish-text">Selamat menempuh hidup baru, semoga menjadi keluarga yang bahagia.</div>
+                    <div class="wish-date">10 Juli 2026</div>
+                </div>
+            </div>
+
+            <!-- Tombol Muat Lebih Banyak -->
+            <div class="wishes-load-more-wrapper">
+                <button type="button" id="btn-load-more" class="wishes-load-btn">Muat Lebih Banyak</button>
+            </div>
+            
+        </div>
+
+    </div>
+</section>
+
+    <!-- ==========================================
+         SECTION FOOTER / PENUTUP
+         ========================================== -->
+    <footer class="footer-section">
+        <div class="footer-container animate-content">
+            
+            <!-- Judul "With Love" -->
+            <h2 class="footer-main-title">With Love</h2>
+            
+            <!-- Teks Pesan Penutup -->
+            <p class="footer-text">
+                Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir serta memberikan doa restu.
+            </p>
+
+            <!-- Nama Pasangan -->
+            <div class="footer-couple-names">
+                <span class="couple-name-item">Rekha</span>
+                <span class="couple-ampersand">&</span>
+                <span class="couple-name-item">Santri</span>
+            </div>
+
+            <!-- Kredit Pembuat -->
+            <div class="footer-credit">
+                <span>Crafted with ❤️ by</span>
+                <span class="footer-brand">HeartBound</span>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- MODAL POPUP QRIS -->
+    <div id="qrisModal" class="qris-modal">
+        <span class="qris-close">&times;</span>
+        <div class="qris-modal-content">
+            <h3>Scan QRIS</h3>
+            <img src="images/qris.png" alt="QRIS Besar">
+            <p>Scan menggunakan m-banking atau e-wallet pilihan Anda.</p>
+        </div>
+    </div>
+
+    <!-- Hubungkan ke file JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
